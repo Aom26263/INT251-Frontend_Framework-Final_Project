@@ -1,0 +1,152 @@
+{
+  "subjects": [
+    {
+      "id": "1",
+      "code": "INT251",
+      "name": "Frontend Development"
+    },
+    {
+      "id": "2",
+      "code": "INT202",
+      "name": "Database Systems"
+    },
+    {
+      "id": "3",
+      "code": "INT210",
+      "name": "Network Fundamentals"
+    },
+    {
+      "id": "4",
+      "code": "GEN101",
+      "name": "English for Communication"
+    },
+    {
+      "id": "5",
+      "code": "MTH110",
+      "name": "Discrete Mathematics"
+    }
+  ],
+  "tasks": [
+    {
+      "id": "1",
+      "title": "Lab 8: React Router Loader",
+      "subject": "INT251",
+      "dueDate": "2026-12-08",
+      "description": "ทำ loader ดึงข้อมูลจาก json-server แล้วแสดงผลเป็นการ์ด",
+      "submitted": false
+    },
+    {
+      "id": "2",
+      "title": "ER Diagram ระบบห้องสมุด",
+      "subject": "INT202",
+      "dueDate": "2026-12-10",
+      "description": "ออกแบบ ER Diagram อย่างน้อย 6 entity พร้อม cardinality",
+      "submitted": false
+    },
+    {
+      "id": "3",
+      "title": "Quiz: Subnetting",
+      "subject": "INT210",
+      "dueDate": "2026-12-11",
+      "description": "ทำแบบฝึกหัด subnetting 20 ข้อใน LEB2",
+      "submitted": false
+    },
+    {
+      "id": "4",
+      "title": "Essay: My Dream Career",
+      "subject": "GEN101",
+      "dueDate": "2026-12-12",
+      "description": "เขียน essay 300 คำ ส่งเป็นไฟล์ PDF",
+      "submitted": false
+    },
+    {
+      "id": "5",
+      "title": "Final Project: Homework Tracker",
+      "subject": "INT251",
+      "dueDate": "2026-12-20",
+      "description": "ใช้ router + context + reducer + form + action + loader",
+      "submitted": true
+    },
+    {
+      "id": "6",
+      "title": "Normalization Worksheet",
+      "subject": "INT202",
+      "dueDate": "2026-12-16",
+      "description": "แปลงตารางให้อยู่ในรูป 3NF พร้อมอธิบายแต่ละขั้น",
+      "submitted": true
+    },
+    {
+      "id": "7",
+      "title": "Proof by Induction Set 4",
+      "subject": "MTH110",
+      "dueDate": "2026-12-18",
+      "description": "พิสูจน์โจทย์ข้อ 1–8 ในชีท",
+      "submitted": true
+    },
+    {
+      "id": "8",
+      "title": "Presentation Slides Group 3",
+      "subject": "GEN101",
+      "dueDate": "2026-12-24",
+      "description": "สไลด์นำเสนอ 10 นาที หัวข้อ Technology in Daily Life",
+      "submitted": false
+    },
+    {
+      "id": "9",
+      "title": "Lab 7: useReducer Todo",
+      "subject": "INT251",
+      "dueDate": "2026-12-03",
+      "description": "ทำ todo app ด้วย useReducer และ Context",
+      "submitted": true
+    },
+    {
+      "id": "10",
+      "title": "SQL JOIN Exercise",
+      "subject": "INT202",
+      "dueDate": "2026-12-05",
+      "description": "เขียน query JOIN 15 ข้อ",
+      "submitted": false
+    },
+    {
+      "id": "11",
+      "title": "Packet Tracer Lab 3",
+      "subject": "INT210",
+      "dueDate": "2026-12-07",
+      "description": "ตั้งค่า VLAN และ inter-VLAN routing",
+      "submitted": false
+    },
+    {
+      "id": "12",
+      "title": "Set Theory Homework",
+      "subject": "MTH110",
+      "dueDate": "2026-12-01",
+      "description": "แบบฝึกหัดท้ายบทที่ 2",
+      "submitted": false
+    },
+    {
+      "id": "13",
+      "title": "Vocabulary Quiz Unit 5",
+      "subject": "GEN101",
+      "dueDate": "2026-12-14",
+      "description": "ท่องคำศัพท์ 50 คำ ทำ quiz ออนไลน์",
+      "submitted": true
+    },
+    {
+      "title": "เทส 2",
+      "subject": "INT251",
+      "dueDate": "2026-12-14",
+      "description": "เทสๆ",
+      "submitted": false,
+      "id": "pTxjc4BViq4"
+    },
+    {
+      "title": "12313",
+      "subject": "INT251",
+      "dueDate": "2026-12-19",
+      "description": "sdwqwe12",
+      "submitted": true,
+      "id": "XOVTMSj6lCU"
+    }
+  ],
+  "$schema": "./node_modules/json-server/schema.json"
+}
